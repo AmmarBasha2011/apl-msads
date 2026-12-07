@@ -1,0 +1,20 @@
+{
+  "name": "msads",
+  "package": "msads",
+  "version": "1.0.0",
+  "title": "مكتبة msads — مكتبة bingads للغة APL للغة APL",
+  "description": "مكتبة bingads للغة APL. كلمات عربية للغة APL تلف حزمة bingads.",
+  "entry": "msads_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "msads"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "msads"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-msads"
+}
